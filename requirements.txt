@@ -1,0 +1,10 @@
+# Install a matching CUDA build of torch/torchvision first; see README.md.
+torch>=2.4
+torchvision>=0.19
+numpy>=1.26
+Pillow>=10.0
+pysodmetrics==1.6.2
+tqdm>=4.66
+# Used by the optional MobileViT-S backbone.
+timm>=1.0.20
+safetensors>=0.4
